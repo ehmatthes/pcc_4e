@@ -1,0 +1,31 @@
+from pathlib import Path
+import csv
+from datetime import date
+import matplotlib.pyplot as plt
+
+data_dir = Path(__file__).parent / "data"
+path = data_dir / "wx_sitka_2025-07.csv"
+
+lines = path.read_text(encoding="utf-8").splitlines()
+reader = csv.DictReader(lines)
+
+# Extract weather data from data file.
+dates, highs = [], []
+for row in reader:
+    current_date = date.fromisoformat(row["DATE"])
+    high = int(row["TMAX"])
+    dates.append(current_date)
+    highs.append(high)
+
+# Plot the weather data.
+plt.style.use("seaborn-v0_8-darkgrid")
+fig, ax = plt.subplots(figsize=(1500, 900, "px"))
+ax.plot(dates, highs, color="red")
+
+# Format plot.
+ax.set_title("Daily High Temperatures, July 2025", fontsize=24)
+fig.autofmt_xdate()
+ax.set_ylabel("Temperature (F)", fontsize=16)
+ax.tick_params(labelsize=16)
+
+plt.show()
