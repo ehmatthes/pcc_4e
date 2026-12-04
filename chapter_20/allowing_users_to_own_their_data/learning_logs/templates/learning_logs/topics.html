@@ -1,0 +1,16 @@
+{% extends "learning_logs/base.html" %}
+
+{% block content %}
+  <h2>Topics</h2>
+
+  {% for topic in topics %}
+    <p>
+      <a href="{% url 'learning_logs:topic' topic.id %}">{{ topic.text }}</a>
+    </p>
+  {% empty %}
+    <p>No topics have been added yet.</p>
+  {% endfor %}
+
+  <a href="{% url 'learning_logs:new_topic' %}">Add a new topic</a>
+
+{% endblock content %}
