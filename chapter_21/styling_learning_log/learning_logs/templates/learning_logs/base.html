@@ -1,0 +1,45 @@
+{% load static %}
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <link rel="stylesheet" href="{% static 'pico.min.css' %}">
+    <link rel="stylesheet" href="{% static 'custom.css' %}">
+    <title>Learning Log</title>
+  </head>
+  <body>
+    <main class="container">
+      <nav>
+        <ul>
+          <li id="site-title">Learning Log</li>
+        </ul>
+
+        <ul>
+          <li><a href="{% url 'learning_logs:index' %}">Home</a></li>
+          <li><a href="{% url 'learning_logs:topics' %}">Topics</a></li>
+
+          {% if user.is_authenticated %}
+            <li>Hello, {{ user.username }}.</li>
+
+            <li>
+              <form action="{% url 'accounts:logout' %}" method='post'>
+                {% csrf_token %}
+                <button class="outline">Log out</button>
+              </form>
+            </li>
+
+          {% else %}
+            <li><a href="{% url 'accounts:register' %}">Register</a></li>
+            <li><a href="{% url 'accounts:login' %}">Log in</a></li>
+          {% endif %}
+        </ul>
+      </nav>
+
+      {% block content %}{% endblock content %}
+
+    </main>
+  </body>
+</html>
