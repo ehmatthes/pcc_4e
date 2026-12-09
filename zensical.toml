@@ -1,6 +1,6 @@
 [project]
-site_url = "https://www.example.com/"
-site_name = "Documentation"
+# site_url = "https://www.example.com/"
+site_name = "Python Crash Course, 4th edition"
 # site_description = "Your project description"
 # site_author = "Your name"
 
@@ -12,7 +12,6 @@ site_name = "Documentation"
 
 nav = [
   { "Get started" = "index.md" },
-  { "Markdown in 5min" = "markdown.md" },
 ]
 
 # extra_css = ["stylesheets/extra.css"]
