@@ -12,6 +12,9 @@ site_name = "Python Crash Course, 4th edition"
 
 nav = [
   { "Home" = "index.md" },
+  { "Solutions" },
+  { "index.md" },
+  { "Chapter 2" = "solutions/chapter_2.md"}
 ]
 
 extra_css = ["stylesheets/extra.css"]
