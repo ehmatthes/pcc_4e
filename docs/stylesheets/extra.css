@@ -2,7 +2,7 @@
     font-size:  1.2em;
 }
 
-/* Give page-level headings the light, prominent style used by MkDocs Material. */
+Give page-level headings the light, prominent style used by MkDocs Material.
 .md-typeset h1 {
     color: var(--md-default-fg-color--light);
     font-size: 2.0em;
