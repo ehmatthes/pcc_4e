@@ -4,7 +4,7 @@ Python Crash Course - Fourth Edition
 A Hands-On, Project-Based Introduction to Programming
 ---
 
-This is a collection of resources for [Python Crash Course, Fourth Edition](), an introductory programming book from [No Starch Press](https://nostarch.com) by Eric Matthes. Click here for a [much cleaner version]() of these online resources.
+This is a collection of resources for [Python Crash Course, Fourth Edition](https://nostarch.com/python-crash-course-4e), an introductory programming book from [No Starch Press](https://nostarch.com) by Eric Matthes. Click here for a [much cleaner version](https://ehmatthes.github.io/pcc_4e/) of these online resources.
 
 ---
 
