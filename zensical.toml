@@ -51,10 +51,10 @@ features = [
   # "toc.integrate",
 ]
 
-# logo = "assets/logo.png"
+logo = "images/pcc_snake_logo.png"
 
-# [project.theme.icon]
-# logo = "lucide/smile"
+[project.theme.icon]
+logo = "images/pcc_snake_logo.png"
 
 # [project.theme.font]
 # text = "Inter"
