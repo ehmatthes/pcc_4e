@@ -1,7 +1,3 @@
----
-
----
-
 # Solutions - Chapter 2
 
 ---
