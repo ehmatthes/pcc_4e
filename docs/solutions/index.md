@@ -11,6 +11,7 @@ Solutions for selected exercises from each chapter can be found below. Be carefu
 Each solution is also available as a standalone file that you can run. These files can be found in the [solution_files/](https://github.com/ehmatthes/pcc_4e/tree/main/solution_files) directory.
 
 - [Chapter 2](chapter_2.md)
+- [Chapter 3](chapter_3.md)
 
 Questions and Feedback
 ---
