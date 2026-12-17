@@ -16,6 +16,7 @@ nav = [
     "solutions/index.md",
     { "Chapter 2" = "solutions/chapter_2.md" },
     { "Chapter 3" = "solutions/chapter_3.md" },
+    { "Chapter 4" = "solutions/chapter_4.md" },
   ] },
 ]
 
