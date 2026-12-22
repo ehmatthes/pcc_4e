@@ -350,17 +350,17 @@ for food in friend_foods:
 ```
 
 ```title="Output:"
-My favorite pizzas are:
-- pepperoni
-- hawaiian
-- veggie
-- meat lover's
+My favorite foods are:
+- pizza
+- falafel
+- carrot cake
+- cannoli
 
-My friend's favorite pizzas are:
-- pepperoni
-- hawaiian
-- veggie
-- pesto
+My friend's favorite foods are:
+- pizza
+- falafel
+- carrot cake
+- ice cream
 ```
 
 ## 4-13: Buffet
