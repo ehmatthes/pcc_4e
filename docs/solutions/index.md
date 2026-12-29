@@ -13,6 +13,7 @@ Each solution is also available as a standalone file that you can run. These fil
 - [Chapter 2](chapter_2.md)
 - [Chapter 3](chapter_3.md)
 - [Chapter 4](chapter_4.md)
+- [Chapter 5](chapter_5.md)
 
 Questions and Feedback
 ---

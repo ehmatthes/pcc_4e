@@ -13,11 +13,13 @@ site_name = "Python Crash Course, 4th edition"
 nav = [
   { "Home" = "index.md" },
   { "Solutions" = [
-    "solutions/index.md",
-    { "Chapter 2" = "solutions/chapter_2.md" },
-    { "Chapter 3" = "solutions/chapter_3.md" },
-    { "Chapter 4" = "solutions/chapter_4.md" },
-  ] },
+      "solutions/index.md",
+      { "Chapter 2" = "solutions/chapter_2.md" },
+      { "Chapter 3" = "solutions/chapter_3.md" },
+      { "Chapter 4" = "solutions/chapter_4.md" },
+      { "Chapter 5" = "solutions/chapter_5.md" },
+    ]
+  },
 ]
 
 extra_css = ["stylesheets/extra.css"]
