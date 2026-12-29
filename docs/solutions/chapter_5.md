@@ -64,7 +64,7 @@ You just earned 5 points!
 
 ### `else` block runs
 
-```python title="alien_colors_2_if_block.py"
+```python title="alien_colors_2_else_block.py"
 alien_color = "yellow"
 
 if alien_color == "green":
