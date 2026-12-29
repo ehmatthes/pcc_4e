@@ -8,45 +8,6 @@ title: "Solutions: Chapter 5"
 
 ---
 
-## 5-1: Conditional Tests
-
-Write a series of conditional tests. Print a statement describing each test and your prediction for the results of each test. Your code should look something like this:
-
-```python
-car = "subaru"
-print("Is car == 'subaru'? I predict True.")
-print(car == "subaru")
-print("\nIs car == 'audi'? I predict False.")
-print(car == "audi")
-```
-
-Look closely at your results, and make sure you understand why each line evaluates to `True` or `False`.
-
-Create at least 10 tests. Have at least five tests evaluate to `True` and another five tests evaluate to `False`.
-
-```python title="conditional_tests.py"
-```
-
-```title="Output:"
-```
-
-## 5-2: More Conditional Tests
-
-You don’t have to limit the number of tests you create to 10. If you want to try more comparisons, write more tests and add them to `conditional_tests.py`. Have at least one `True` and one `False` result for each of the following:
-
-- Tests for equality and inequality with strings
-- Tests using the `lower()` method
-- Numerical tests involving equality and inequality, greater than and less than, greater than or equal to, and less than or equal to
-- Tests using the `and` keyword and the `or` keyword
-- Tests for whether an item is in a list
-- Tests for whether an item is not in a list
-
-```python title="conditional_tests.py"
-```
-
-```title="Output:"
-```
-
 ## 5-3: Alien Colors #1
 
 Imagine an alien was just shot down in a game. Create a variable called `alien_color` and assign it a value of `'green'`, `'yellow'`, or `'red'`.
@@ -54,11 +15,29 @@ Imagine an alien was just shot down in a game. Create a variable called `alien_c
 - Write an `if` statement to test whether the alien’s color is green. If it is, print a message that the player just earned 5 points.
 - Write one version of this program that passes the `if` test and another that fails. (The version that fails will have no output.)
 
-```python title="alien_colors.py"
+### Passing version
+
+```python title="alien_colors_1.py"
+alien_color = "green"
+
+if alien_color == "green":
+    print("You just earned 5 points!")
 ```
 
 ```title="Output:"
+You just earned 5 points!
 ```
+
+### Failing version
+
+```python title="alien_colors_1_fail.py"
+alien_color = "red"
+
+if alien_color == "green":
+    print("You just earned 5 points!")
+```
+
+(This program has no output.)
 
 ## 5-4: Alien Colors #2
 
