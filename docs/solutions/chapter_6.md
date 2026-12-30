@@ -179,7 +179,7 @@ for river, country in rivers.items():
     print(f"The {river.title()} flows through {country.title()}.")
 
 print("\nThe following rivers are included in this data set:")
-for river in rivers.keys():
+for river in rivers:
     print(f"- {river.title()}")
 
 print("\nThe following countries are included in this data set:")
@@ -231,7 +231,7 @@ print("\n")
 
 coders = ["phil", "josh", "david", "becca", "sarah", "matt", "danielle"]
 for coder in coders:
-    if coder in favorite_languages.keys():
+    if coder in favorite_languages:
         print(f"Thank you for taking the poll, {coder.title()}!")
     else:
         print(f"{coder.title()}, what's your favorite programming language?")
