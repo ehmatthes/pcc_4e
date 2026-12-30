@@ -13,9 +13,24 @@ title: "Solutions: Chapter 6"
 Use a dictionary to store information about a person you know. Store their name, age, and the city in which they live. You should have keys such as `name`, `age`, and `city`. Print each piece of information stored in your dictionary.
 
 ```python title="person.py"
+person = {
+    "first_name": "eric",
+    "last_name": "matthes",
+    "age": 43,
+    "city": "sitka",
+}
+
+print(person["first_name"])
+print(person["last_name"])
+print(person["age"])
+print(person["city"])
 ```
 
 ```title="Output:"
+eric
+matthes
+43
+sitka
 ```
 
 ## 6-2: Favorite Numbers
@@ -23,9 +38,36 @@ Use a dictionary to store information about a person you know. Store their name,
 Use a dictionary to store people’s favorite numbers. Think of five names, and use them as keys in your dictionary. Think of a favorite number for each person and store each as a value in your dictionary. Print each person’s name and their favorite number. To make it more interesting, poll a few friends and get some actual data for your program.
 
 ```python title="favorite_numbers.py"
+favorite_numbers = {
+    "mandy": 42,
+    "micah": 23,
+    "gus": 7,
+    "hank": 1_000_000,
+    "maggie": 0,
+    }
+
+num = favorite_numbers["mandy"]
+print(f"Mandy's favorite number is {num}.")
+
+num = favorite_numbers["micah"]
+print(f"Micah's favorite number is {num}.")
+
+num = favorite_numbers["gus"]
+print(f"Gus's favorite number is {num}.")
+
+num = favorite_numbers["hank"]
+print(f"Hank's favorite number is {num}.")
+
+num = favorite_numbers["maggie"]
+print(f"Maggie's favorite number is {num}.")
 ```
 
 ```title="Output:"
+Mandy's favorite number is 42.
+Micah's favorite number is 23.
+Gus's favorite number is 7.
+Hank's favorite number is 1000000.
+Maggie's favorite number is 0.
 ```
 
 ## 6-3: Glossary
@@ -36,9 +78,40 @@ A Python dictionary can be used to model an actual dictionary. However, to avoid
 - Print each word and its meaning as neatly formatted output. You might print the word followed by a colon and then its meaning, or print the word on one line and then print its meaning indented on a second line. Use the newline character (`\n`) to insert a blank line between each word-meaning pair in your output.
 
 ```python title="glossary.py"
+glossary = {
+    "string": "A series of characters.",
+    "comment": "A note in a program that the Python interpreter ignores.",
+    "list": "A collection of items in a particular order.",
+    "loop": "Work through a collection of items, one at a time.",
+    "dictionary": "A collection of key-value pairs.",
+    }
+
+word = "string"
+print(f"\n{word.title()}: {glossary[word]}")
+
+word = "comment"
+print(f"\n{word.title()}: {glossary[word]}")
+
+word = "list"
+print(f"\n{word.title()}: {glossary[word]}")
+
+word = "loop"
+print(f"\n{word.title()}: {glossary[word]}")
+
+word = "dictionary"
+print(f"\n{word.title()}: {glossary[word]}")
 ```
 
 ```title="Output:"
+String: A series of characters.
+
+Comment: A note in a program that the Python interpreter ignores.
+
+List: A collection of items in a particular order.
+
+Loop: Work through a collection of items, one at a time.
+
+Dictionary: A collection of key-value pairs.
 ```
 
 ## 6-4: Glossary 2
@@ -127,9 +200,3 @@ Make a dictionary called `cities`. Use the names of three cities as keys in your
 
 ```title="Output:"
 ```
-
-## 6-12: Extensions
-
-We’re now working with examples that are complex enough that they can be extended in any number of ways. Use one of the example programs from this chapter and extend it by adding new keys and values, changing the context of the program, or improving the formatting of the output.
-
-
