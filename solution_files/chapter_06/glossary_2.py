@@ -9,7 +9,7 @@ glossary = {
     "conditional test": "A comparison between two values.",
     "float": "A numerical value with a decimal component.",
     "boolean expression": "An expression that evaluates to True or False.",
-    }
+}
 
 for word, definition in glossary.items():
     print(f"\n{word.title()}: {definition}")

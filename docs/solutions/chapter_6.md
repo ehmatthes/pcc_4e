@@ -44,7 +44,7 @@ favorite_numbers = {
     "gus": 7,
     "hank": 1_000_000,
     "maggie": 0,
-    }
+}
 
 num = favorite_numbers["mandy"]
 print(f"Mandy's favorite number is {num}.")
@@ -84,7 +84,7 @@ glossary = {
     "list": "A collection of items in a particular order.",
     "loop": "Work through a collection of items, one at a time.",
     "dictionary": "A collection of key-value pairs.",
-    }
+}
 
 word = "string"
 print(f"\n{word.title()}: {glossary[word]}")
@@ -130,7 +130,7 @@ glossary = {
     "conditional test": "A comparison between two values.",
     "float": "A numerical value with a decimal component.",
     "boolean expression": "An expression that evaluates to True or False.",
-    }
+}
 
 for word, definition in glossary.items():
     print(f"\n{word.title()}: {definition}")
@@ -173,7 +173,7 @@ rivers = {
     "fraser": "canada",
     "kuskokwim": "alaska",
     "yangtze": "china",
-    }
+}
 
 for river, country in rivers.items():
     print(f"The {river.title()} flows through {country.title()}.")
@@ -290,7 +290,7 @@ for person in people:
     name = f"{person["first_name"].title()} {person["last_name"].title()}"
     age = person["age"]
     city = person["city"].title()
-    
+
     print(f"{name}, of {city}, is {age} years old.")
 ```
 
@@ -450,7 +450,7 @@ cities = {
     "kathmandu": {
         "country": "nepal",
         "population": 975_453,
-        "nearby mountains": "himilaya",
+        "nearby mountains": "himalaya",
     }
 }
 
@@ -461,19 +461,19 @@ for city, city_info in cities.items():
 
     print(f"\n{city.title()} is in {country}.")
     print(f"  It has a population of about {population}.")
-    print(f"  The {mountains} mounats are nearby.")
+    print(f"  The {mountains} mountains are nearby.")
 ```
 
 ```title="Output:"
 Santiago is in Chile.
   It has a population of about 6310000.
-  The Andes mounats are nearby.
+  The Andes mountains are nearby.
 
 Talkeetna is in United States.
   It has a population of about 876.
-  The Alaska Range mounats are nearby.
+  The Alaska Range mountains are nearby.
 
 Kathmandu is in Nepal.
   It has a population of about 975453.
-  The Himilaya mounats are nearby.
+  The Himalaya mountains are nearby.
 ```
