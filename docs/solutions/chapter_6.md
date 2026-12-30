@@ -257,9 +257,47 @@ Danielle, what's your favorite programming language?
 Start with the program you wrote for Exercise 6-1. Make two new dictionaries representing different people, and store all three dictionaries in a list called `people`. Loop through your list of people. As you loop through the list, print everything you know about each person.
 
 ```python title="people.py"
+# Make an empty list to store people in.
+people = []
+
+# Define some people, and add them to the list.
+person = {
+    "first_name": "eric",
+    "last_name": "matthes",
+    "age": 46,
+    "city": "sitka",
+}
+people.append(person)
+
+person = {
+    "first_name": "lemmy",
+    "last_name": "matthes",
+    "age": 2,
+    "city": "sitka",
+}
+people.append(person)
+
+person = {
+    "first_name": "willie",
+    "last_name": "matthes",
+    "age": 11,
+    "city": "sitka",
+}
+people.append(person)
+
+# Display all of the information in the dictionary.
+for person in people:
+    name = f"{person["first_name"].title()} {person["last_name"].title()}"
+    age = person["age"]
+    city = person["city"].title()
+    
+    print(f"{name}, of {city}, is {age} years old.")
 ```
 
 ```title="Output:"
+Eric Matthes, of Sitka, is 46 years old.
+Lemmy Matthes, of Sitka, is 2 years old.
+Willie Matthes, of Sitka, is 11 years old.
 ```
 
 ## 6-8: Pets
@@ -267,9 +305,65 @@ Start with the program you wrote for Exercise 6-1. Make two new dictionaries rep
 Make several dictionaries, each representing a different pet. In each dictionary, include the kind of animal and the owner’s name. Store these dictionaries in a list called `pets`. Next, loop through your list and print everything you know about each pet.
 
 ```python title="pets.py"
+# Make an empty list to store the pets in.
+pets = []
+
+# Make individual pets, and store each one in the list.
+pet = {
+    "animal type": "python",
+    "name": "john",
+    "owner": "guido",
+    "weight": 43,
+    "eats": "bugs",
+}
+pets.append(pet)
+
+pet = {
+    "animal type": "chicken",
+    "name": "clarence",
+    "owner": "tiffany",
+    "weight": 2,
+    "eats": "seeds",
+}
+pets.append(pet)
+
+pet = {
+    "animal type": "dog",
+    "name": "peso",
+    "owner": "eric",
+    "weight": 37,
+    "eats": "shoes",
+}
+pets.append(pet)
+
+# Display information about each pet.
+for pet in pets:
+    print(f"\nHere's what I know about {pet["name"].title()}:")
+    for key, value in pet.items():
+        print(f"\t{key}: {value}")
 ```
 
 ```title="Output:"
+Here's what I know about John:
+        animal type: python
+        name: john
+        owner: guido
+        weight: 43
+        eats: bugs
+
+Here's what I know about Clarence:
+        animal type: chicken
+        name: clarence
+        owner: tiffany
+        weight: 2
+        eats: seeds
+
+Here's what I know about Peso:
+        animal type: dog
+        name: peso
+        owner: eric
+        weight: 37
+        eats: shoes
 ```
 
 ## 6-9: Favorite Places
@@ -277,19 +371,64 @@ Make several dictionaries, each representing a different pet. In each dictionary
 Make a dictionary called `favorite_places`. Think of three names to use as keys in the dictionary, and store one to three favorite places for each person. To make this exercise a bit more interesting, ask some friends to name a few of their favorite places. Loop through the dictionary and print each person’s name and their favorite places.
 
 ```python title="favorite_places.py"
+favorite_places = {
+    "eric": ["bear mountain", "death valley", "tierra del fuego"],
+    "erin": ["hawaii", "iceland"],
+    "willie": ["mt. verstovia", "the playground", "new hampshire"]
+}
+
+for name, places in favorite_places.items():
+    print(f"\n{name.title()} likes the following places:")
+    for place in places:
+        print(f"- {place.title()}")
 ```
 
 ```title="Output:"
+Eric likes the following places:
+- Bear Mountain
+- Death Valley
+- Tierra Del Fuego
+
+Erin likes the following places:
+- Hawaii
+- Iceland
+
+Willie likes the following places:
+- Mt. Verstovia
+- The Playground
+- New Hampshire
 ```
 
 ## 6-10: Favorite Numbers
 
 Modify your program from Exercise 6-2 so each person can have more than one favorite number. Then print each person’s name along with their favorite numbers.
 
-```python title="favorite_numbers_2.py"
+```python title="favorite_numbers_6_10.py"
+favorite_numbers = {
+    "mandy": [42, 17],
+    "micah": [42, 39, 56],
+    "gus": [7, 12],
+}
+
+for name, numbers in favorite_numbers.items():
+    print(f"\n{name.title()} likes the following numbers:")
+    for number in numbers:
+        print(f"  {number}")
 ```
 
 ```title="Output:"
+Mandy likes the following numbers:
+  42
+  17
+
+Micah likes the following numbers:
+  42
+  39
+  56
+
+Gus likes the following numbers:
+  7
+  12
 ```
 
 ## 6-11: Cities
@@ -297,7 +436,44 @@ Modify your program from Exercise 6-2 so each person can have more than one favo
 Make a dictionary called `cities`. Use the names of three cities as keys in your dictionary. Create a dictionary of information about each city and include the country the city is in, its approximate population, and one fact about the city. The keys for each city’s dictionary should be something like `country`, `population`, and `fact`. Print the name of each city and all the information you have stored about it.
 
 ```python title="cities.py"
+cities = {
+    "santiago": {
+        "country": "chile",
+        "population": 6_310_000,
+        "nearby mountains": "andes",
+    },
+    "talkeetna": {
+        "country": "united states",
+        "population": 876,
+        "nearby mountains": "alaska range",
+    },
+    "kathmandu": {
+        "country": "nepal",
+        "population": 975_453,
+        "nearby mountains": "himilaya",
+    }
+}
+
+for city, city_info in cities.items():
+    country = city_info["country"].title()
+    population = city_info["population"]
+    mountains = city_info["nearby mountains"].title()
+
+    print(f"\n{city.title()} is in {country}.")
+    print(f"  It has a population of about {population}.")
+    print(f"  The {mountains} mounats are nearby.")
 ```
 
 ```title="Output:"
+Santiago is in Chile.
+  It has a population of about 6310000.
+  The Andes mounats are nearby.
+
+Talkeetna is in United States.
+  It has a population of about 876.
+  The Alaska Range mounats are nearby.
+
+Kathmandu is in Nepal.
+  It has a population of about 975453.
+  The Himilaya mounats are nearby.
 ```

@@ -4,7 +4,7 @@ favorite_numbers = {
     "gus": 7,
     "hank": 1_000_000,
     "maggie": 0,
-    }
+}
 
 num = favorite_numbers["mandy"]
 print(f"Mandy's favorite number is {num}.")
