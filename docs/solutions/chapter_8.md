@@ -12,12 +12,17 @@ title: "Solutions: Chapter 8"
 
 Write a function called `display_message()` that prints one sentence telling everyone what you’re learning about in this chapter. Call the function, and make sure the message displays correctly.
 
-```python title="display_message.py"
+```python title="message.py"
+def display_message():
+    """Display a message about what I'm learning."""
+    msg = "I'm learning to store code in functions."
+    print(msg)
 
+display_message()
 ```
 
 ```title="Output:"
-
+I'm learning to store code in functions.
 ```
 
 ## 8-2: Favorite Book
@@ -25,11 +30,15 @@ Write a function called `display_message()` that prints one sentence telling eve
 Write a function called `favorite_book()` that accepts one parameter, `title`. The function should print a message, such as *One of my favorite books is Alice in Wonderland.* Call the function, making sure to include a book title as an argument in the function call.
 
 ```python title="favorite_book.py"
+def favorite_book(title):
+    """Display a message about someone's favorite book."""
+    print(f"{title} is one of my favorite books.")
 
+favorite_book("The Abstract Wild")
 ```
 
 ```title="Output:"
-
+The Abstract Wild is one of my favorite books.
 ```
 
 ## 8-3: T-Shirt
