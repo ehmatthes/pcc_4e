@@ -13,9 +13,14 @@ title: "Solutions: Chapter 7"
 Write a program that asks the user what kind of rental car they’d like. Print a message about that car, such as *Let me see if I can find you a Subaru.*
 
 ```python title="rental_car.py"
+car = input("What kind of car would you like? ")
+
+print(f"Let me see if I can find you a {car.title()}.")
 ```
 
 ```title="Output:"
+What kind of car would you like? Toyota Tacoma
+Let me see if I can find you a Toyota Tacoma.
 ```
 
 ## 7-2: Restaurant Seating
@@ -23,9 +28,18 @@ Write a program that asks the user what kind of rental car they’d like. Print 
 Write a program that asks the user how many people are in their dinner group. If the answer is more than eight, print a message saying they’ll have to wait for a table. Otherwise, report that their table is ready.
 
 ```python title="restaurant_seating.py"
+party_size = input("How many people are in your dinner party tonight? ")
+party_size = int(party_size)
+
+if party_size > 8:
+    print("I'm sorry, you'll have to wait for a table.")
+else:
+    print("Your table is ready.")
 ```
 
 ```title="Output:"
+How many people are in your dinner party tonight? 5
+Your table is ready.
 ```
 
 ## 7-3: Multiples of Ten
@@ -33,9 +47,25 @@ Write a program that asks the user how many people are in their dinner group. If
 Ask the user for a number, and then report whether the number is a multiple of 10.
 
 ```python title="multiples_of_ten.py"
+number = input("Give me a number, please: ")
+number = int(number)
+
+if number % 10 == 0:
+    print(f"{number} is a multiple of 10.")
+else:
+    print(f"{number} is not a multiple of 10.")
 ```
 
 ```title="Output:"
+Give me a number, please: 27
+27 is not a multiple of 10.
+```
+
+Or:
+
+```title="Output:"
+Give me a number, please: 80
+80 is a multiple of 10.
 ```
 
 ## 7-4: Pizza Toppings
