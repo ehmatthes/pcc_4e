@@ -70,12 +70,35 @@ Give me a number, please: 80
 
 ## 7-4: Pizza Toppings
 
-Write a loop that prompts the user to enter a series of pizza toppings until they enter a quit value. As they enter each topping, print a message saying you’ll add that topping to their pizza.
+Write a loop that prompts the user to enter a series of pizza toppings until they enter a `quit` value. As they enter each topping, print a message saying you’ll add that topping to their pizza.
 
 ```python title="pizza_toppings.py"
+prompt = "\nWhat topping would you like on your pizza?"
+prompt += "\nEnter 'quit' when you are finished: "
+
+while True:
+    topping = input(prompt)
+    if topping != "quit":
+        print(f"  I'll add {topping} to your pizza.")
+    else:
+        break
 ```
 
 ```title="Output:"
+What topping would you like on your pizza?
+Enter 'quit' when you are finished: pepperoni
+  I'll add pepperoni to your pizza.
+
+What topping would you like on your pizza?
+Enter 'quit' when you are finished: sausage
+  I'll add sausage to your pizza.
+
+What topping would you like on your pizza?
+Enter 'quit' when you are finished: green peppers
+  I'll add green peppers to your pizza.
+
+What topping would you like on your pizza?
+Enter 'quit' when you are finished: quit
 ```
 
 ## 7-5: Movie Tickets
@@ -83,33 +106,42 @@ Write a loop that prompts the user to enter a series of pizza toppings until the
 A movie theater charges different ticket prices depending on a person’s age. If a person is under the age of 3, the ticket is free; if they’re between 3 and 12, the ticket is $10; and if they’re over 12, the ticket is $15. Write a loop in which you ask users their age and tell them the cost of their movie ticket.
 
 ```python title="movie_tickets.py"
+prompt = "\nHow old are you?"
+prompt += "\nEnter 'quit' when you are finished. "
+
+while True:
+    age = input(prompt)
+    if age == 'quit':
+        break
+    age = int(age)
+
+    if age < 3:
+        print("  You get in free!")
+    elif age < 13:
+        print("  Your ticket is $10.")
+    else:
+        print("  Your ticket is $15.")
 ```
 
 ```title="Output:"
-```
+How old are you?
+Enter 'quit' when you are finished. 2
+  You get in free!
 
-## 7-6: Three Exits
+How old are you?
+Enter 'quit' when you are finished. 3
+  Your ticket is $10.
 
-Write different versions of either Exercise 7-4 or 7-5 that do each of the following at least once:
+How old are you?
+Enter 'quit' when you are finished. 12
+  Your ticket is $10.
 
-- Use a conditional test in the `while` statement to stop the loop.
-- Use an active variable to control how long the loop runs.
-- Use a `break` statement to exit the loop when the user enters a quit value.
+How old are you?
+Enter 'quit' when you are finished. 18
+  Your ticket is $15.
 
-```python title="three_exits.py"
-```
-
-```title="Output:"
-```
-
-## 7-7: Infinity
-
-Write a loop that never ends, and run it. (To end the loop, press `Ctrl-C` or close the window displaying the output.)
-
-```python title="infinity.py"
-```
-
-```title="Output:"
+How old are you?
+Enter 'quit' when you are finished. quit
 ```
 
 ## 7-8: Deli
