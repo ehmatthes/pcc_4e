@@ -375,23 +375,36 @@ Final lists:
 Write a function that accepts a list of items a person wants on a sandwich. The function should have one parameter that collects as many items as the function call provides, and it should print a summary of the sandwich that’s being ordered. Call the function three times, using a different number of arguments each time.
 
 ```python title="sandwiches.py"
+def make_sandwich(*items):
+    """Make a sandwich with the given items."""
+    print("\nI'll make you a great sandwich:")
+    for item in items:
+        print(f"  ...adding {item} to your sandwich.")
+    print("Your sandwich is ready!")
 
+make_sandwich("roast beef", "cheddar cheese", "lettuce", "honey dijon")
+make_sandwich("turkey", "apple slices", "honey mustard")
+make_sandwich("peanut butter", "strawberry jam")
 ```
 
 ```title="Output:"
+I'll make you a great sandwich:
+  ...adding roast beef to your sandwich.
+  ...adding cheddar cheese to your sandwich.
+  ...adding lettuce to your sandwich.
+  ...adding honey dijon to your sandwich.
+Your sandwich is ready!
 
-```
+I'll make you a great sandwich:
+  ...adding turkey to your sandwich.
+  ...adding apple slices to your sandwich.
+  ...adding honey mustard to your sandwich.
+Your sandwich is ready!
 
-## 8-13: User Profile
-
-Start with a copy of `user_profile.py` from page 166. Build a profile of yourself by calling `build_profile()`, using your typical username and a field of study you’d like to explore more. Include three other key-value pairs that you might include in an online profile as well.
-
-```python title="user_profile.py"
-
-```
-
-```title="Output:"
-
+I'll make you a great sandwich:
+  ...adding peanut butter to your sandwich.
+  ...adding strawberry jam to your sandwich.
+Your sandwich is ready!
 ```
 
 ## 8-14: Cars
@@ -403,11 +416,28 @@ Write a function that stores information about a car in a dictionary. The functi
 Print the dictionary that’s returned to make sure all the information was stored correctly.
 
 ```python title="cars.py"
+def make_car(manufacturer, model, **options):
+    """Make a dictionary representing a car."""
+    car_dict = {
+        "manufacturer": manufacturer.title(),
+        "model": model.title(),
+        }
+    for option, value in options.items():
+        car_dict[option] = value
 
+    return car_dict
+
+my_outback = make_car("subaru", "outback", color="blue", tow_package=True)
+print(my_outback)
+
+my_old_accord = make_car("honda", "accord", year=1991, color="white",
+        headlights="popup")
+print(my_old_accord)
 ```
 
 ```title="Output:"
-
+{'manufacturer': 'Subaru', 'model': 'Outback', 'color': 'blue', 'tow_package': True}
+{'manufacturer': 'Honda', 'model': 'Accord', 'year': 1991, 'color': 'white', 'headlights': 'popup'}
 ```
 
 ## 8-15: Printing Models
