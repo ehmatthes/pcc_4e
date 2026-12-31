@@ -174,8 +174,8 @@ With number of songs:
 def make_album(artist, title, num_songs=None):
     """Build a dictionary containing information about an album."""
     album_dict = {
-        "artist": artist.title(),
-        "title": title.title(),
+        "artist": artist,
+        "title": title,
         }
     if num_songs is not None:
         album_dict["num_songs"] = num_songs
@@ -209,8 +209,8 @@ Start with your program from Exercise 8-7. Write a `while` loop that allows user
 def make_album(artist, title, num_songs=None):
     """Build a dictionary containing information about an album."""
     album_dict = {
-        "artist": artist.title(),
-        "title": title.title(),
+        "artist": artist,
+        "title": title,
         }
     if num_songs is not None:
         album_dict["num_songs"] = num_songs
@@ -227,7 +227,7 @@ while True:
     title = input(title_prompt)
     if title == "quit":
         break
-    
+
     artist = input(artist_prompt)
     if artist == "quit":
         break
@@ -243,15 +243,15 @@ Enter 'quit' at any time to stop.
 
 What album are you thinking of? Number of the Beast
 Who's the artist? Iron Maiden
-{'artist': 'Iron Maiden', 'title': 'Number Of The Beast'}
+{'artist': 'Iron Maiden', 'title': 'Number of The Beast'}
 
 What album are you thinking of? Touch of Class
 Who's the artist? Angel Romero
-{'artist': 'Angel Romero', 'title': 'Touch Of Class'}
+{'artist': 'Angel Romero', 'title': 'Touch of Class'}
 
 What album are you thinking of? Rust in Peace
 Who's the artist? Megadeth
-{'artist': 'Megadeth', 'title': 'Rust In Peace'}
+{'artist': 'Megadeth', 'title': 'Rust in Peace'}
 
 What album are you thinking of? quit
 

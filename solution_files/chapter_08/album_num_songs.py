@@ -1,8 +1,8 @@
 def make_album(artist, title, num_songs=None):
     """Build a dictionary containing information about an album."""
     album_dict = {
-        "artist": artist.title(),
-        "title": title.title(),
+        "artist": artist,
+        "title": title,
         }
     if num_songs is not None:
         album_dict["num_songs"] = num_songs
