@@ -195,10 +195,10 @@ print(album)
 ```
 
 ```title="Output:"
-{'artist': 'Metallica', 'title': 'Ride The Lightning'}
+{'artist': 'Metallica', 'title': 'Ride the Lightning'}
 {'artist': 'Beethoven', 'title': 'Complete Piano Concertos'}
 {'artist': 'Willie Nelson', 'title': 'Red Headed Stranger'}
-{'artist': 'Iron Maiden', 'title': 'Piece Of Mind', 'num_songs': 8}
+{'artist': 'Iron Maiden', 'title': 'Piece of Mind', 'num_songs': 8}
 ```
 
 ## 8-8: User Albums
@@ -243,7 +243,7 @@ Enter 'quit' at any time to stop.
 
 What album are you thinking of? Number of the Beast
 Who's the artist? Iron Maiden
-{'artist': 'Iron Maiden', 'title': 'Number of The Beast'}
+{'artist': 'Iron Maiden', 'title': 'Number of the Beast'}
 
 What album are you thinking of? Touch of Class
 Who's the artist? Angel Romero
