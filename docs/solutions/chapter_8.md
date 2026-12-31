@@ -117,11 +117,24 @@ Write a function called `city_country()` that takes in the name of a city and it
 Call your function with at least three city-country pairs, and print the values that are returned.
 
 ```python title="city_names.py"
+def city_country(city, country):
+    """Return a string like "Santiago, Chile"."""
+    return f"{city}, {country}"
 
+city = city_country("Santiago", "Chile")
+print(city)
+
+city = city_country("Ushuaia", "Argentina")
+print(city)
+
+city = city_country("Longyearbyen", "Svalbard")
+print(city)
 ```
 
 ```title="Output:"
-
+Santiago, Chile
+Ushuaia, Argentina
+Longyearbyen, Svalbard
 ```
 
 ## 8-7: Album
@@ -131,11 +144,61 @@ Write a function called `make_album()` that builds a dictionary describing a mus
 Use `None` to add an optional parameter to `make_album()` that allows you to store the number of songs on an album. If the function call includes a value for the number of songs, add that value to the album’s dictionary. Make at least one new function call that includes the number of songs on an album.
 
 ```python title="album.py"
+def make_album(artist, title):
+    """Build a dictionary containing information about an album."""
+    album_dict = {
+        "artist": artist,
+        "title": title,
+        }
+    return album_dict
 
+album = make_album("Metallica", "Ride the Lightning")
+print(album)
+
+album = make_album("Beethoven", "Complete Piano Concertos")
+print(album)
+
+album = make_album("Willie Nelson", "Red Headed Stranger")
+print(album)
 ```
 
 ```title="Output:"
+{'artist': 'Metallica', 'title': 'Ride the Lightning'}
+{'artist': 'Beethoven', 'title': 'Complete Piano Concertos'}
+{'artist': 'Willie Nelson', 'title': 'Red Headed Stranger'}
+```
 
+With number of songs:
+
+```python title="album_num_songs.py"
+def make_album(artist, title, num_songs=None):
+    """Build a dictionary containing information about an album."""
+    album_dict = {
+        "artist": artist.title(),
+        "title": title.title(),
+        }
+    if num_songs is not None:
+        album_dict["num_songs"] = num_songs
+    return album_dict
+
+album = make_album("Metallica", "Ride the Lightning")
+print(album)
+
+album = make_album("Beethoven", "Complete Piano Concertos")
+print(album)
+
+album = make_album("Willie Nelson", "Red Headed Stranger")
+print(album)
+
+album = make_album("Iron Maiden", "Piece of Mind", num_songs=8)
+print(album)
+```
+
+```title="Output:"
+{'artist': 'Metallica', 'title': 'Ride The Lightning'}
+{'artist': 'Beethoven', 'title': 'Complete Piano Concertos'}
+{'artist': 'Willie Nelson', 'title': 'Red Headed Stranger'}
+{'artist': 'Iron Maiden', 'title': 'Piece Of Mind', 'num_songs': 8}
 ```
 
 ## 8-8: User Albums
@@ -143,11 +206,56 @@ Use `None` to add an optional parameter to `make_album()` that allows you to sto
 Start with your program from Exercise 8-7. Write a `while` loop that allows users to enter an album’s artist and title. Once you have that information, call `make_album()` with the user’s input and print the dictionary that’s created. Be sure to include a quit value in the `while` loop.
 
 ```python title="user_albums.py"
+def make_album(artist, title, num_songs=None):
+    """Build a dictionary containing information about an album."""
+    album_dict = {
+        "artist": artist.title(),
+        "title": title.title(),
+        }
+    if num_songs is not None:
+        album_dict["num_songs"] = num_songs
+    return album_dict
 
+# Prepare the prompts.
+title_prompt = "\nWhat album are you thinking of? "
+artist_prompt = "Who's the artist? "
+
+# Let the user know how to quit.
+print("Enter 'quit' at any time to stop.")
+
+while True:
+    title = input(title_prompt)
+    if title == "quit":
+        break
+    
+    artist = input(artist_prompt)
+    if artist == "quit":
+        break
+
+    album = make_album(artist, title)
+    print(album)
+
+print("\nThanks for responding!")
 ```
 
 ```title="Output:"
+Enter 'quit' at any time to stop.
 
+What album are you thinking of? Number of the Beast
+Who's the artist? Iron Maiden
+{'artist': 'Iron Maiden', 'title': 'Number Of The Beast'}
+
+What album are you thinking of? Touch of Class
+Who's the artist? Angel Romero
+{'artist': 'Angel Romero', 'title': 'Touch Of Class'}
+
+What album are you thinking of? Rust in Peace
+Who's the artist? Megadeth
+{'artist': 'Megadeth', 'title': 'Rust In Peace'}
+
+What album are you thinking of? quit
+
+Thanks for responding!
 ```
 
 ## 8-9: Messages
